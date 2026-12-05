@@ -17,10 +17,10 @@ If you have the first test build, remove `SeasonalityExpandedWorldSnowFix.dll` b
 ## Required mods
 
 - BepInEx
-- Seasonality 3.8.3 or 3.8.4
-- Expand World Size 1.43.0 or 1.44.0 (or later)
+- Seasonality 3.8.7
+- Expand World Size 1.46.0
 
-Expand World Data is optional. This build is for Valheim 1.0.17.
+Expand World Data is optional. This build is for Valheim 1.0.32.
 
 ## Settings
 
